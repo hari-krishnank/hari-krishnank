@@ -45,14 +45,6 @@
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
-<!--
-### 🚀 Featured Projects
-
-| Project | Stack | Description |
-|---|---|---|
-| [project-name](https://github.com/hari-krishnank/project-name) | Angular · NgRx · Node | One-line summary |
--->
-
 <br>
 
 ## 🔗 Links
@@ -70,6 +62,15 @@
 </p>
 
 <p align="center">
-  <img width="600" height="200" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=hari-krishnank&show_icons=true&theme=vision-friendly-dark">
-  <img width="400" height="200" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hari-krishnank&size_weight=0.15&count_weight=0.5&layout=compact&theme=vision-friendly-dark">
+  <img width="800" alt="Profile details" src="./profile-summary-card-output/github_dark/0-profile-details.svg">
+</p>
+
+<p align="center">
+  <img width="49%" alt="GitHub stats" src="./profile-summary-card-output/github_dark/3-stats.svg">
+  <img width="49%" alt="Top languages" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg">
+</p>
+
+<p align="center">
+  <img width="49%" alt="Most commit language" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg">
+  <img width="49%" alt="Productive time" src="./profile-summary-card-output/github_dark/4-productive-time.svg">
 </p>
