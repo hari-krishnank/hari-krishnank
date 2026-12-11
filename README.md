@@ -16,7 +16,7 @@
 - 🌱 Currently learning **Angular Signals & NgRx**
 - 💬 Ask me about **React, Angular, Node.js, Express.js, MongoDB, TypeScript**
 - 📂 Projects: [My Repositories](https://github.com/hari-krishnank?tab=repositories)
-- 📫 Reach me at **hkharikrishnan23@gmail.com**
+- 📫 Reach me at **hkharikrishnan.dev@gmail.com**
 
 <br>
 
@@ -111,7 +111,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hkharikrishnan)
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hari-krishnank)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hkharikrishnan23@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hkharikrishnan.dev@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/__harikrishnank___)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_harikrishnan____)
 
