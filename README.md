@@ -117,12 +117,12 @@
 
 <br>
 
-<p align="center">
+<!-- <p align="center">
   <img width="800" alt="GitHub streak stats" src="https://streak-stats.demolab.com?user=hari-krishnank&theme=highcontrast&hide_border=true&border_radius=5&card_width=800">
-</p>
+</p> -->
 
 <!-- Replace YOUR-APP with your own Vercel deployment of github-readme-stats (see setup notes) -->
-<p align="center">
+<!-- <p align="center">
   <img height="180" alt="GitHub stats" src="https://YOUR-APP.vercel.app/api?username=hari-krishnank&show_icons=true&include_all_commits=true&count_private=true&theme=vision-friendly-dark&hide_border=true">
   <img height="180" alt="Top languages" src="https://YOUR-APP.vercel.app/api/top-langs/?username=hari-krishnank&layout=compact&size_weight=0.5&count_weight=0.5&langs_count=8&theme=vision-friendly-dark&hide_border=true">
-</p>
+</p> -->
